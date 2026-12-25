@@ -1,0 +1,11 @@
+[project]
+name = "robotsecurity"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy","scipy","pandas","scikit-learn","matplotlib","seaborn","pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+
+testpaths = ["tests/test_phase3.py"]

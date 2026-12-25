@@ -1,0 +1,10 @@
+method,category,hits,n,rate
+fixed,numeric,14,14,1.0
+fixed,temporal,12,14,0.8571428571428571
+fixed,cross,3,14,0.21428571428571427
+forest,numeric,11,14,0.7857142857142857
+forest,temporal,11,14,0.7857142857142857
+forest,cross,11,14,0.7857142857142857
+fusion,numeric,14,14,1.0
+fusion,temporal,12,14,0.8571428571428571
+fusion,cross,3,14,0.21428571428571427

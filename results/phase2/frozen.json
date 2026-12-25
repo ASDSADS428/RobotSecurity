@@ -1,0 +1,69 @@
+{
+  "utc": "2026-12-24T07:23:38.047187+00:00",
+  "params": {
+    "fixed": {
+      "weights": [
+        1.0
+      ],
+      "threshold": 1.2500281586234718,
+      "review": 1.2033191970485724
+    },
+    "forest": {
+      "weights": [
+        1.0
+      ],
+      "threshold": 0.6083813319825429,
+      "review": 0.606574051839937
+    },
+    "fusion": {
+      "weights": [
+        0.2,
+        0.2,
+        0.6
+      ],
+      "threshold": 1.567050985689466,
+      "review": 1.3849067952258298
+    }
+  },
+  "config": {
+    "seed": 20261224,
+    "hz": 60,
+    "epochs": {
+      "train": 0,
+      "val": 20,
+      "test": 40
+    },
+    "freeze_frames": 12,
+    "spike_rad": 0.45,
+    "force_shift": 45,
+    "trees": 100,
+    "neighbors": 5
+  },
+  "cases": [
+    "old_epoch40_sampled",
+    "midgap5_epoch40_sampled"
+  ],
+  "envs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "injection_seed": 20261225,
+  "limits": [
+    1.8500099182128906,
+    7.969547510147095,
+    45.59604319959706
+  ],
+  "hashes": {
+    "src\\phase2\\core.py": "c9497cc65673f9dcc7223dbaca15881bce5053b12ee0b37ed57814950196d96d",
+    "src\\detect.py": "f41b1d5bb112fe2dcbf53e2e036522d05f58cf53d0bb7c7e29bb7deced671810",
+    "src\\phase2\\gateway.py": "608acfc556a8a8ae8438f1cd3e044882da37c961bee4511223200940c77dee48",
+    "results\\phase2\\sources.csv": "f3469c8f41827ec2c84e17eef99eb61386808886ace4f83296ec7fd72712b78c",
+    "data\\processed\\signals.npz": "18ca4e2ade05d1ea19f4b8a4c7a684c359c4f112b7d19b0e546c1798fdccfe55",
+    "data\\processed\\samples.csv": "78c4659632df984d87f58ef33b2f51b13e97b75ad3004ec6e6e6c83db367b40c"
+  }
+}

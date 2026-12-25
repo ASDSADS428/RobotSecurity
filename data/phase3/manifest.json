@@ -1,0 +1,8 @@
+{
+  "data/phase3/reference.npz": "41f6835efeea58813ff0a0ec2e2c96a0d5d9010d91d79d931955b136832fcdd8",
+  "data/phase3/joints.json": "29df8dde9edc8370c935e256bf3cf5dba2d760f377e9ddf3852bc8f98981df1a",
+  "data/phase2/signals.npz": "b2fd7ac40ea17c264e9e779419538842dc82f78e11b8d11d7c4187dc87a201e4",
+  "results/phase2/frozen.json": "2f079249acc427101e6c3c7b7f994a7d8219fe902cf6d02bc6f9cca09ca701ce",
+  "configs/phase1.json": "45da9825c162f3d753149e5061b2e85614eefafd048139e34f9f8dabcd10add2",
+  "src/dataset.py": "da39495d06a37ef0fcc7f9d523e595383976c33d139abdc138e4eab4f3153eb2"
+}

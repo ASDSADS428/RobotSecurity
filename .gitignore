@@ -1,0 +1,12 @@
+.venv*/
+.cache/
+__pycache__/
+.pytest_cache/
+.env*
+.streamlit/secrets.toml
+results/phase3/events/
+*.npz
+*.npy
+results/phase3/screenshots/
+results/phase2/figures/04_signals.png
+notes/phase3_report.md
